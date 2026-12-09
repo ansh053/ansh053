@@ -14,7 +14,8 @@ I build practical security tools and detection pipelines using Python, Linux, an
 
 - **[NetGuard-NIDS](https://github.com/ansh053/NetGuard-NIDS)** — AI-powered Network Intrusion Detection System built to classify suspicious traffic patterns and surface real-time network alerts through a live monitoring dashboard.
 - **[LogAuditor-Pro](https://github.com/ansh053/LogAuditor-Pro)** — Unsupervised ML incident and anomaly auditor using Isolation Forest, automated feature engineering, and an interactive Streamlit dashboard to detect behavioral anomalies in server logs.
-- **Forensic-Tool *(In Development)*** — Full-stack digital and mobile forensics platform featuring Python FastAPI, disk image ingestion (`.dd`/`.E01`), Android ADB extraction, YARA/STIX2 IOC scanning, and hash-chained chain-of-custody reporting.
+- **[Forensic-tool](https://github.com/ansh053/Forensic-tool)** — Digital Forensics & Incident Response Workbench
+A full-stack digital forensics platform built on Kali Linux for tamper-evident evidence intake, automated artifact dissection, offline threat intelligence scanning, and court-ready reporting.
 
 ---
 
